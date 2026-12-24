@@ -1,0 +1,253 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Malaysia Calendar//Public Holidays 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sarawak public holidays 2027
+X-WR-TIMEZONE:Asia/Kuala_Lumpur
+BEGIN:VEVENT
+UID:20270101-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+DESCRIPTION:Tahun Baharu\nhttps://malaysiacalender.com/malaysia-public-holi
+ day-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270206-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Chinese New Year
+DESCRIPTION:Tahun Baharu Cina\nhttps://malaysiacalender.com/malaysia-public
+ -holiday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270207-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Chinese New Year (second day)
+DESCRIPTION:Tahun Baharu Cina (Hari Kedua)\nhttps://malaysiacalender.com/ma
+ laysia-public-holiday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270208-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Replacement holiday (expected): Chinese New Year (second day)
+DESCRIPTION:Cuti ganti (dijangka): Tahun Baharu Cina (Hari Kedua)\nWorked o
+ ut from the usual replacement rule. Check with your state or employer.\nht
+ tps://malaysiacalender.com/malaysia-public-holiday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270310-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Hari Raya Aidilfitri
+DESCRIPTION:Hari Raya Puasa\nDate subject to change.\nhttps://malaysiacalen
+ der.com/malaysia-public-holiday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270311-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Hari Raya Aidilfitri (second day)
+DESCRIPTION:Hari Raya Puasa (Hari Kedua)\nDate subject to change.\nhttps://
+ malaysiacalender.com/malaysia-public-holiday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270326-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Good Friday\nhttps://malaysiacalender.com/malaysia-public-holid
+ ay-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270501-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Hari Pekerja\nhttps://malaysiacalender.com/malaysia-public-holi
+ day-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270517-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Hari Raya Haji
+DESCRIPTION:Hari Raya Qurban\nDate subject to change.\nhttps://malaysiacale
+ nder.com/malaysia-public-holiday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Wesak Day
+DESCRIPTION:Hari Wesak\nhttps://malaysiacalender.com/malaysia-public-holida
+ y-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Gawai Dayak
+DESCRIPTION:Perayaan Hari Gawai Dayak\nhttps://malaysiacalender.com/malaysi
+ a-public-holiday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270602-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Gawai Dayak (second day)
+DESCRIPTION:Perayaan Hari Gawai Dayak (Hari Kedua)\nhttps://malaysiacalende
+ r.com/malaysia-public-holiday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270606-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Awal Muharram
+DESCRIPTION:Awal Muharam (Maal Hijrah)\nhttps://malaysiacalender.com/malays
+ ia-public-holiday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270607-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Yang di-Pertuan Agong's Birthday
+DESCRIPTION:Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong
+ \nhttps://malaysiacalender.com/malaysia-public-holiday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270608-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Replacement holiday (expected): Awal Muharram
+DESCRIPTION:Cuti ganti (dijangka): Awal Muharam (Maal Hijrah)\nWorked out f
+ rom the usual replacement rule. Check with your state or employer.\nhttps:
+ //malaysiacalender.com/malaysia-public-holiday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270722-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Sarawak Independence Day
+DESCRIPTION:Hari Kemerdekaan Sarawak\nhttps://malaysiacalender.com/malaysia
+ -public-holiday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270815-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Prophet Muhammad's Birthday
+DESCRIPTION:Maulidur Rasul\nhttps://malaysiacalender.com/malaysia-public-ho
+ liday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270816-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Replacement holiday (expected): Prophet Muhammad's Birthday
+DESCRIPTION:Cuti ganti (dijangka): Maulidur Rasul\nWorked out from the usua
+ l replacement rule. Check with your state or employer.\nhttps://malaysiaca
+ lender.com/malaysia-public-holiday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:National Day
+DESCRIPTION:Hari Kebangsaan\nhttps://malaysiacalender.com/malaysia-public-h
+ oliday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20270916-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Malaysia Day
+DESCRIPTION:Hari Malaysia\nhttps://malaysiacalender.com/malaysia-public-hol
+ iday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20271009-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Governor of Sarawak's Birthday
+DESCRIPTION:Hari Jadi Yang di-Pertua Negeri Sarawak\nhttps://malaysiacalend
+ er.com/malaysia-public-holiday-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:20271225-1-sarawak@malaysiacalender.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Hari Krismas\nhttps://malaysiacalender.com/malaysia-public-holi
+ day-2027/
+TRANSP:TRANSPARENT
+CATEGORIES:Public holiday
+END:VEVENT
+END:VCALENDAR
