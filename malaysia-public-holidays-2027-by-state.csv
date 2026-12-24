@@ -1,0 +1,346 @@
+date,day,state,state_code,holiday,holiday_ms,type,subject_to_change,source
+2027-01-01,Friday,Kuala Lumpur,MY-14,New Year's Day,Tahun Baharu,state,no,https://malaysiacalender.com
+2027-01-01,Friday,Labuan,MY-15,New Year's Day,Tahun Baharu,state,no,https://malaysiacalender.com
+2027-01-01,Friday,Melaka,MY-04,New Year's Day,Tahun Baharu,state,no,https://malaysiacalender.com
+2027-01-01,Friday,Negeri Sembilan,MY-05,New Year's Day,Tahun Baharu,state,no,https://malaysiacalender.com
+2027-01-01,Friday,Pahang,MY-06,New Year's Day,Tahun Baharu,state,no,https://malaysiacalender.com
+2027-01-01,Friday,Penang,MY-07,New Year's Day,Tahun Baharu,state,no,https://malaysiacalender.com
+2027-01-01,Friday,Perak,MY-08,New Year's Day,Tahun Baharu,state,no,https://malaysiacalender.com
+2027-01-01,Friday,Putrajaya,MY-16,New Year's Day,Tahun Baharu,state,no,https://malaysiacalender.com
+2027-01-01,Friday,Sabah,MY-12,New Year's Day,Tahun Baharu,state,no,https://malaysiacalender.com
+2027-01-01,Friday,Sarawak,MY-13,New Year's Day,Tahun Baharu,state,no,https://malaysiacalender.com
+2027-01-01,Friday,Selangor,MY-10,New Year's Day,Tahun Baharu,state,no,https://malaysiacalender.com
+2027-01-06,Wednesday,Kedah,MY-02,Israk and Mikraj,Israk dan Mikraj,state,no,https://malaysiacalender.com
+2027-01-06,Wednesday,Negeri Sembilan,MY-05,Israk and Mikraj,Israk dan Mikraj,state,no,https://malaysiacalender.com
+2027-01-06,Wednesday,Perlis,MY-09,Israk and Mikraj,Israk dan Mikraj,state,no,https://malaysiacalender.com
+2027-01-06,Wednesday,Terengganu,MY-11,Israk and Mikraj,Israk dan Mikraj,state,no,https://malaysiacalender.com
+2027-01-14,Thursday,Negeri Sembilan,MY-05,Yang di-Pertuan Besar of Negeri Sembilan's Birthday,Hari Keputeraan Yang di-Pertuan Besar Negeri Sembilan,state,no,https://malaysiacalender.com
+2027-01-22,Friday,Johor,MY-01,Thaipusam,Hari Thaipusam,state,no,https://malaysiacalender.com
+2027-01-22,Friday,Kuala Lumpur,MY-14,Thaipusam,Hari Thaipusam,state,no,https://malaysiacalender.com
+2027-01-22,Friday,Negeri Sembilan,MY-05,Thaipusam,Hari Thaipusam,state,no,https://malaysiacalender.com
+2027-01-22,Friday,Penang,MY-07,Thaipusam,Hari Thaipusam,state,no,https://malaysiacalender.com
+2027-01-22,Friday,Perak,MY-08,Thaipusam,Hari Thaipusam,state,no,https://malaysiacalender.com
+2027-01-22,Friday,Putrajaya,MY-16,Thaipusam,Hari Thaipusam,state,no,https://malaysiacalender.com
+2027-01-22,Friday,Selangor,MY-10,Thaipusam,Hari Thaipusam,state,no,https://malaysiacalender.com
+2027-02-01,Monday,Kuala Lumpur,MY-14,Federal Territory Day,Hari Wilayah Persekutuan,state,no,https://malaysiacalender.com
+2027-02-01,Monday,Labuan,MY-15,Federal Territory Day,Hari Wilayah Persekutuan,state,no,https://malaysiacalender.com
+2027-02-01,Monday,Putrajaya,MY-16,Federal Territory Day,Hari Wilayah Persekutuan,state,no,https://malaysiacalender.com
+2027-02-06,Saturday,Johor,MY-01,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Kedah,MY-02,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Kelantan,MY-03,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Kuala Lumpur,MY-14,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Labuan,MY-15,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Melaka,MY-04,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Negeri Sembilan,MY-05,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Pahang,MY-06,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Penang,MY-07,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Perak,MY-08,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Perlis,MY-09,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Putrajaya,MY-16,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Sabah,MY-12,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Sarawak,MY-13,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Selangor,MY-10,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-06,Saturday,Terengganu,MY-11,Chinese New Year,Tahun Baharu Cina,federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Johor,MY-01,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Kedah,MY-02,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Kelantan,MY-03,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),state,no,https://malaysiacalender.com
+2027-02-07,Sunday,Kuala Lumpur,MY-14,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Labuan,MY-15,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Melaka,MY-04,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Negeri Sembilan,MY-05,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Pahang,MY-06,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Penang,MY-07,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Perak,MY-08,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Perlis,MY-09,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Putrajaya,MY-16,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Sabah,MY-12,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Sarawak,MY-13,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Selangor,MY-10,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),federal,no,https://malaysiacalender.com
+2027-02-07,Sunday,Terengganu,MY-11,Chinese New Year (second day),Tahun Baharu Cina (Hari Kedua),state,no,https://malaysiacalender.com
+2027-02-08,Monday,Johor,MY-01,First day of Ramadan,Awal Ramadan,state,yes,https://malaysiacalender.com
+2027-02-08,Monday,Kedah,MY-02,First day of Ramadan,Awal Ramadan,state,yes,https://malaysiacalender.com
+2027-02-08,Monday,Kuala Lumpur,MY-14,Replacement holiday (expected): Chinese New Year (second day),Cuti ganti (dijangka): Tahun Baharu Cina (Hari Kedua),replacement,yes,https://malaysiacalender.com
+2027-02-08,Monday,Labuan,MY-15,Replacement holiday (expected): Chinese New Year (second day),Cuti ganti (dijangka): Tahun Baharu Cina (Hari Kedua),replacement,yes,https://malaysiacalender.com
+2027-02-08,Monday,Melaka,MY-04,Replacement holiday (expected): Chinese New Year (second day),Cuti ganti (dijangka): Tahun Baharu Cina (Hari Kedua),replacement,yes,https://malaysiacalender.com
+2027-02-08,Monday,Negeri Sembilan,MY-05,Replacement holiday (expected): Chinese New Year (second day),Cuti ganti (dijangka): Tahun Baharu Cina (Hari Kedua),replacement,yes,https://malaysiacalender.com
+2027-02-08,Monday,Pahang,MY-06,Replacement holiday (expected): Chinese New Year (second day),Cuti ganti (dijangka): Tahun Baharu Cina (Hari Kedua),replacement,yes,https://malaysiacalender.com
+2027-02-08,Monday,Penang,MY-07,Replacement holiday (expected): Chinese New Year (second day),Cuti ganti (dijangka): Tahun Baharu Cina (Hari Kedua),replacement,yes,https://malaysiacalender.com
+2027-02-08,Monday,Perak,MY-08,Replacement holiday (expected): Chinese New Year (second day),Cuti ganti (dijangka): Tahun Baharu Cina (Hari Kedua),replacement,yes,https://malaysiacalender.com
+2027-02-08,Monday,Perlis,MY-09,Replacement holiday (expected): Chinese New Year (second day),Cuti ganti (dijangka): Tahun Baharu Cina (Hari Kedua),replacement,yes,https://malaysiacalender.com
+2027-02-08,Monday,Putrajaya,MY-16,Replacement holiday (expected): Chinese New Year (second day),Cuti ganti (dijangka): Tahun Baharu Cina (Hari Kedua),replacement,yes,https://malaysiacalender.com
+2027-02-08,Monday,Sabah,MY-12,Replacement holiday (expected): Chinese New Year (second day),Cuti ganti (dijangka): Tahun Baharu Cina (Hari Kedua),replacement,yes,https://malaysiacalender.com
+2027-02-08,Monday,Sarawak,MY-13,Replacement holiday (expected): Chinese New Year (second day),Cuti ganti (dijangka): Tahun Baharu Cina (Hari Kedua),replacement,yes,https://malaysiacalender.com
+2027-02-08,Monday,Selangor,MY-10,Replacement holiday (expected): Chinese New Year (second day),Cuti ganti (dijangka): Tahun Baharu Cina (Hari Kedua),replacement,yes,https://malaysiacalender.com
+2027-02-09,Tuesday,Johor,MY-01,Replacement holiday (expected): Chinese New Year (second day),Cuti ganti (dijangka): Tahun Baharu Cina (Hari Kedua),replacement,yes,https://malaysiacalender.com
+2027-02-20,Saturday,Melaka,MY-04,Declaration of Independence Date Day,Hari Pengisytiharan Tarikh Kemerdekaan,state,no,https://malaysiacalender.com
+2027-02-24,Wednesday,Kelantan,MY-03,Nuzul Al-Quran,Hari Nuzul Al-Quran,state,no,https://malaysiacalender.com
+2027-02-24,Wednesday,Kuala Lumpur,MY-14,Nuzul Al-Quran,Hari Nuzul Al-Quran,state,no,https://malaysiacalender.com
+2027-02-24,Wednesday,Labuan,MY-15,Nuzul Al-Quran,Hari Nuzul Al-Quran,state,no,https://malaysiacalender.com
+2027-02-24,Wednesday,Pahang,MY-06,Nuzul Al-Quran,Hari Nuzul Al-Quran,state,no,https://malaysiacalender.com
+2027-02-24,Wednesday,Penang,MY-07,Nuzul Al-Quran,Hari Nuzul Al-Quran,state,no,https://malaysiacalender.com
+2027-02-24,Wednesday,Perak,MY-08,Nuzul Al-Quran,Hari Nuzul Al-Quran,state,no,https://malaysiacalender.com
+2027-02-24,Wednesday,Perlis,MY-09,Nuzul Al-Quran,Hari Nuzul Al-Quran,state,no,https://malaysiacalender.com
+2027-02-24,Wednesday,Putrajaya,MY-16,Nuzul Al-Quran,Hari Nuzul Al-Quran,state,no,https://malaysiacalender.com
+2027-02-24,Wednesday,Selangor,MY-10,Nuzul Al-Quran,Hari Nuzul Al-Quran,state,no,https://malaysiacalender.com
+2027-02-24,Wednesday,Terengganu,MY-11,Nuzul Al-Quran,Hari Nuzul Al-Quran,state,no,https://malaysiacalender.com
+2027-03-04,Thursday,Terengganu,MY-11,Anniversary of the Sultan of Terengganu's Installation,Hari Ulang Tahun Pertabalan Sultan Terengganu,state,no,https://malaysiacalender.com
+2027-03-10,Wednesday,Johor,MY-01,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Kedah,MY-02,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Kelantan,MY-03,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Kuala Lumpur,MY-14,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Labuan,MY-15,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Melaka,MY-04,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Negeri Sembilan,MY-05,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Pahang,MY-06,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Penang,MY-07,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Perak,MY-08,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Perlis,MY-09,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Putrajaya,MY-16,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Sabah,MY-12,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Sarawak,MY-13,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Selangor,MY-10,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-10,Wednesday,Terengganu,MY-11,Hari Raya Aidilfitri,Hari Raya Puasa,federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Johor,MY-01,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Kedah,MY-02,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Kelantan,MY-03,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Kuala Lumpur,MY-14,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Labuan,MY-15,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Melaka,MY-04,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Negeri Sembilan,MY-05,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Pahang,MY-06,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Penang,MY-07,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Perak,MY-08,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Perlis,MY-09,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Putrajaya,MY-16,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Sabah,MY-12,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Sarawak,MY-13,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Selangor,MY-10,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-11,Thursday,Terengganu,MY-11,Hari Raya Aidilfitri (second day),Hari Raya Puasa (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-03-12,Friday,Melaka,MY-04,Hari Raya Aidilfitri (third day),Hari Raya Puasa (Hari Ketiga),state,yes,https://malaysiacalender.com
+2027-03-23,Tuesday,Johor,MY-01,Sultan of Johor's Birthday,Hari Keputeraan Sultan Johor,state,no,https://malaysiacalender.com
+2027-03-26,Friday,Sabah,MY-12,Good Friday,Good Friday,state,no,https://malaysiacalender.com
+2027-03-26,Friday,Sarawak,MY-13,Good Friday,Good Friday,state,no,https://malaysiacalender.com
+2027-03-30,Tuesday,Sabah,MY-12,Governor of Sabah's Birthday,Hari Jadi Yang di-Pertua Negeri Sabah,state,no,https://malaysiacalender.com
+2027-04-26,Monday,Terengganu,MY-11,Sultan of Terengganu's Birthday,Hari Keputeraan Sultan Terengganu,state,no,https://malaysiacalender.com
+2027-05-01,Saturday,Johor,MY-01,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Kedah,MY-02,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Kelantan,MY-03,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Kuala Lumpur,MY-14,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Labuan,MY-15,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Melaka,MY-04,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Negeri Sembilan,MY-05,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Pahang,MY-06,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Penang,MY-07,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Perak,MY-08,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Perlis,MY-09,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Putrajaya,MY-16,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Sabah,MY-12,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Sarawak,MY-13,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Selangor,MY-10,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-01,Saturday,Terengganu,MY-11,Labour Day,Hari Pekerja,federal,no,https://malaysiacalender.com
+2027-05-16,Sunday,Kelantan,MY-03,Arafah Day,Hari Arafah,state,yes,https://malaysiacalender.com
+2027-05-16,Sunday,Terengganu,MY-11,Arafah Day,Hari Arafah,state,yes,https://malaysiacalender.com
+2027-05-17,Monday,Johor,MY-01,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Kedah,MY-02,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Kelantan,MY-03,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Kuala Lumpur,MY-14,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Labuan,MY-15,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Melaka,MY-04,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Negeri Sembilan,MY-05,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Pahang,MY-06,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Penang,MY-07,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Perak,MY-08,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Perlis,MY-09,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Perlis,MY-09,Raja of Perlis's Birthday,Hari Ulang Tahun Keputeraan Raja Perlis,state,no,https://malaysiacalender.com
+2027-05-17,Monday,Putrajaya,MY-16,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Sabah,MY-12,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Sarawak,MY-13,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Selangor,MY-10,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-17,Monday,Terengganu,MY-11,Hari Raya Haji,Hari Raya Qurban,federal,yes,https://malaysiacalender.com
+2027-05-18,Tuesday,Kedah,MY-02,Hari Raya Haji (second day),Hari Raya Qurban (Hari Kedua),state,yes,https://malaysiacalender.com
+2027-05-18,Tuesday,Kelantan,MY-03,Hari Raya Haji (second day),Hari Raya Qurban (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-05-18,Tuesday,Perlis,MY-09,Hari Raya Haji (second day),Hari Raya Qurban (Hari Kedua),state,yes,https://malaysiacalender.com
+2027-05-18,Tuesday,Terengganu,MY-11,Hari Raya Haji (second day),Hari Raya Qurban (Hari Kedua),federal,yes,https://malaysiacalender.com
+2027-05-19,Wednesday,Perlis,MY-09,Replacement holiday (expected): Raja of Perlis's Birthday,Cuti ganti (dijangka): Hari Ulang Tahun Keputeraan Raja Perlis,replacement,yes,https://malaysiacalender.com
+2027-05-20,Thursday,Johor,MY-01,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Kedah,MY-02,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Kelantan,MY-03,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Kuala Lumpur,MY-14,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Labuan,MY-15,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Melaka,MY-04,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Negeri Sembilan,MY-05,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Pahang,MY-06,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Penang,MY-07,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Perak,MY-08,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Perlis,MY-09,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Putrajaya,MY-16,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Sabah,MY-12,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Sarawak,MY-13,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Selangor,MY-10,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-20,Thursday,Terengganu,MY-11,Wesak Day,Hari Wesak,federal,no,https://malaysiacalender.com
+2027-05-22,Saturday,Pahang,MY-06,Hari Hol of the late Sultan Ahmad Shah,Hari Hol Almarhum Sultan Ahmad Shah,state,no,https://malaysiacalender.com
+2027-05-30,Sunday,Labuan,MY-15,Harvest Festival,Pesta Kaamatan,state,no,https://malaysiacalender.com
+2027-05-30,Sunday,Sabah,MY-12,Harvest Festival,Pesta Kaamatan,state,no,https://malaysiacalender.com
+2027-05-31,Monday,Labuan,MY-15,Harvest Festival (second day),Pesta Kaamatan (Hari Kedua),state,no,https://malaysiacalender.com
+2027-05-31,Monday,Sabah,MY-12,Harvest Festival (second day),Pesta Kaamatan (Hari Kedua),state,no,https://malaysiacalender.com
+2027-06-01,Tuesday,Labuan,MY-15,Replacement holiday (expected): Harvest Festival,Cuti ganti (dijangka): Pesta Kaamatan,replacement,yes,https://malaysiacalender.com
+2027-06-01,Tuesday,Sabah,MY-12,Replacement holiday (expected): Harvest Festival,Cuti ganti (dijangka): Pesta Kaamatan,replacement,yes,https://malaysiacalender.com
+2027-06-01,Tuesday,Sarawak,MY-13,Gawai Dayak,Perayaan Hari Gawai Dayak,state,no,https://malaysiacalender.com
+2027-06-02,Wednesday,Sarawak,MY-13,Gawai Dayak (second day),Perayaan Hari Gawai Dayak (Hari Kedua),state,no,https://malaysiacalender.com
+2027-06-06,Sunday,Johor,MY-01,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Kedah,MY-02,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Kelantan,MY-03,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Kuala Lumpur,MY-14,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Labuan,MY-15,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Melaka,MY-04,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Negeri Sembilan,MY-05,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Pahang,MY-06,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Penang,MY-07,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Perak,MY-08,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Perlis,MY-09,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Putrajaya,MY-16,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Sabah,MY-12,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Sarawak,MY-13,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Selangor,MY-10,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-06,Sunday,Terengganu,MY-11,Awal Muharram,Awal Muharam (Maal Hijrah),federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Johor,MY-01,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Kedah,MY-02,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Kelantan,MY-03,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Kuala Lumpur,MY-14,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Labuan,MY-15,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Melaka,MY-04,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Negeri Sembilan,MY-05,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Pahang,MY-06,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Penang,MY-07,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Perak,MY-08,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Perlis,MY-09,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Putrajaya,MY-16,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Sabah,MY-12,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Sarawak,MY-13,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Selangor,MY-10,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-07,Monday,Terengganu,MY-11,Yang di-Pertuan Agong's Birthday,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,federal,no,https://malaysiacalender.com
+2027-06-08,Tuesday,Johor,MY-01,Replacement holiday (expected): Awal Muharram,Cuti ganti (dijangka): Awal Muharam (Maal Hijrah),replacement,yes,https://malaysiacalender.com
+2027-06-08,Tuesday,Kuala Lumpur,MY-14,Replacement holiday (expected): Awal Muharram,Cuti ganti (dijangka): Awal Muharam (Maal Hijrah),replacement,yes,https://malaysiacalender.com
+2027-06-08,Tuesday,Labuan,MY-15,Replacement holiday (expected): Awal Muharram,Cuti ganti (dijangka): Awal Muharam (Maal Hijrah),replacement,yes,https://malaysiacalender.com
+2027-06-08,Tuesday,Melaka,MY-04,Replacement holiday (expected): Awal Muharram,Cuti ganti (dijangka): Awal Muharam (Maal Hijrah),replacement,yes,https://malaysiacalender.com
+2027-06-08,Tuesday,Negeri Sembilan,MY-05,Replacement holiday (expected): Awal Muharram,Cuti ganti (dijangka): Awal Muharam (Maal Hijrah),replacement,yes,https://malaysiacalender.com
+2027-06-08,Tuesday,Pahang,MY-06,Replacement holiday (expected): Awal Muharram,Cuti ganti (dijangka): Awal Muharam (Maal Hijrah),replacement,yes,https://malaysiacalender.com
+2027-06-08,Tuesday,Penang,MY-07,Replacement holiday (expected): Awal Muharram,Cuti ganti (dijangka): Awal Muharam (Maal Hijrah),replacement,yes,https://malaysiacalender.com
+2027-06-08,Tuesday,Perak,MY-08,Replacement holiday (expected): Awal Muharram,Cuti ganti (dijangka): Awal Muharam (Maal Hijrah),replacement,yes,https://malaysiacalender.com
+2027-06-08,Tuesday,Perlis,MY-09,Replacement holiday (expected): Awal Muharram,Cuti ganti (dijangka): Awal Muharam (Maal Hijrah),replacement,yes,https://malaysiacalender.com
+2027-06-08,Tuesday,Putrajaya,MY-16,Replacement holiday (expected): Awal Muharram,Cuti ganti (dijangka): Awal Muharam (Maal Hijrah),replacement,yes,https://malaysiacalender.com
+2027-06-08,Tuesday,Sabah,MY-12,Replacement holiday (expected): Awal Muharram,Cuti ganti (dijangka): Awal Muharam (Maal Hijrah),replacement,yes,https://malaysiacalender.com
+2027-06-08,Tuesday,Sarawak,MY-13,Replacement holiday (expected): Awal Muharram,Cuti ganti (dijangka): Awal Muharam (Maal Hijrah),replacement,yes,https://malaysiacalender.com
+2027-06-08,Tuesday,Selangor,MY-10,Replacement holiday (expected): Awal Muharram,Cuti ganti (dijangka): Awal Muharam (Maal Hijrah),replacement,yes,https://malaysiacalender.com
+2027-06-20,Sunday,Kedah,MY-02,Sultan of Kedah's Birthday,Hari Keputeraan Sultan Kedah,state,no,https://malaysiacalender.com
+2027-07-07,Wednesday,Penang,MY-07,George Town World Heritage City Day,Hari Ulang Tahun Perisytiharan Tapak Warisan Dunia,state,no,https://malaysiacalender.com
+2027-07-10,Saturday,Penang,MY-07,Governor of Penang's Birthday,Hari Jadi Yang di-Pertua Negeri Pulau Pinang,state,no,https://malaysiacalender.com
+2027-07-11,Sunday,Johor,MY-01,Hari Hol of the late Sultan Iskandar,Hari Hol Almarhum Sultan Iskandar,state,no,https://malaysiacalender.com
+2027-07-12,Monday,Johor,MY-01,Replacement holiday (expected): Hari Hol of the late Sultan Iskandar,Cuti ganti (dijangka): Hari Hol Almarhum Sultan Iskandar,replacement,yes,https://malaysiacalender.com
+2027-07-22,Thursday,Sarawak,MY-13,Sarawak Independence Day,Hari Kemerdekaan Sarawak,state,no,https://malaysiacalender.com
+2027-07-30,Friday,Pahang,MY-06,Sultan of Pahang's Birthday,Hari Keputeraan Sultan Pahang,state,no,https://malaysiacalender.com
+2027-08-15,Sunday,Johor,MY-01,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Kedah,MY-02,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Kelantan,MY-03,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Kuala Lumpur,MY-14,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Labuan,MY-15,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Melaka,MY-04,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Negeri Sembilan,MY-05,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Pahang,MY-06,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Penang,MY-07,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Perak,MY-08,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Perlis,MY-09,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Putrajaya,MY-16,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Sabah,MY-12,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Sarawak,MY-13,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Selangor,MY-10,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-15,Sunday,Terengganu,MY-11,Prophet Muhammad's Birthday,Maulidur Rasul,federal,no,https://malaysiacalender.com
+2027-08-16,Monday,Johor,MY-01,Replacement holiday (expected): Prophet Muhammad's Birthday,Cuti ganti (dijangka): Maulidur Rasul,replacement,yes,https://malaysiacalender.com
+2027-08-16,Monday,Kuala Lumpur,MY-14,Replacement holiday (expected): Prophet Muhammad's Birthday,Cuti ganti (dijangka): Maulidur Rasul,replacement,yes,https://malaysiacalender.com
+2027-08-16,Monday,Labuan,MY-15,Replacement holiday (expected): Prophet Muhammad's Birthday,Cuti ganti (dijangka): Maulidur Rasul,replacement,yes,https://malaysiacalender.com
+2027-08-16,Monday,Melaka,MY-04,Replacement holiday (expected): Prophet Muhammad's Birthday,Cuti ganti (dijangka): Maulidur Rasul,replacement,yes,https://malaysiacalender.com
+2027-08-16,Monday,Negeri Sembilan,MY-05,Replacement holiday (expected): Prophet Muhammad's Birthday,Cuti ganti (dijangka): Maulidur Rasul,replacement,yes,https://malaysiacalender.com
+2027-08-16,Monday,Pahang,MY-06,Replacement holiday (expected): Prophet Muhammad's Birthday,Cuti ganti (dijangka): Maulidur Rasul,replacement,yes,https://malaysiacalender.com
+2027-08-16,Monday,Penang,MY-07,Replacement holiday (expected): Prophet Muhammad's Birthday,Cuti ganti (dijangka): Maulidur Rasul,replacement,yes,https://malaysiacalender.com
+2027-08-16,Monday,Perak,MY-08,Replacement holiday (expected): Prophet Muhammad's Birthday,Cuti ganti (dijangka): Maulidur Rasul,replacement,yes,https://malaysiacalender.com
+2027-08-16,Monday,Perlis,MY-09,Replacement holiday (expected): Prophet Muhammad's Birthday,Cuti ganti (dijangka): Maulidur Rasul,replacement,yes,https://malaysiacalender.com
+2027-08-16,Monday,Putrajaya,MY-16,Replacement holiday (expected): Prophet Muhammad's Birthday,Cuti ganti (dijangka): Maulidur Rasul,replacement,yes,https://malaysiacalender.com
+2027-08-16,Monday,Sabah,MY-12,Replacement holiday (expected): Prophet Muhammad's Birthday,Cuti ganti (dijangka): Maulidur Rasul,replacement,yes,https://malaysiacalender.com
+2027-08-16,Monday,Sarawak,MY-13,Replacement holiday (expected): Prophet Muhammad's Birthday,Cuti ganti (dijangka): Maulidur Rasul,replacement,yes,https://malaysiacalender.com
+2027-08-16,Monday,Selangor,MY-10,Replacement holiday (expected): Prophet Muhammad's Birthday,Cuti ganti (dijangka): Maulidur Rasul,replacement,yes,https://malaysiacalender.com
+2027-08-24,Tuesday,Melaka,MY-04,Governor of Melaka's Birthday,Hari Jadi Yang di-Pertua Negeri Melaka,state,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Johor,MY-01,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Kedah,MY-02,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Kelantan,MY-03,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Kuala Lumpur,MY-14,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Labuan,MY-15,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Melaka,MY-04,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Negeri Sembilan,MY-05,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Pahang,MY-06,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Penang,MY-07,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Perak,MY-08,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Perlis,MY-09,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Putrajaya,MY-16,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Sabah,MY-12,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Sarawak,MY-13,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Selangor,MY-10,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-08-31,Tuesday,Terengganu,MY-11,National Day,Hari Kebangsaan,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Johor,MY-01,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Kedah,MY-02,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Kelantan,MY-03,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Kuala Lumpur,MY-14,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Labuan,MY-15,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Melaka,MY-04,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Negeri Sembilan,MY-05,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Pahang,MY-06,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Penang,MY-07,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Perak,MY-08,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Perlis,MY-09,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Putrajaya,MY-16,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Sabah,MY-12,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Sarawak,MY-13,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Selangor,MY-10,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-16,Thursday,Terengganu,MY-11,Malaysia Day,Hari Malaysia,federal,no,https://malaysiacalender.com
+2027-09-29,Wednesday,Kelantan,MY-03,Sultan of Kelantan's Birthday,Hari Keputeraan Sultan Kelantan,state,no,https://malaysiacalender.com
+2027-09-30,Thursday,Kelantan,MY-03,Sultan of Kelantan's Birthday (second day),Hari Keputeraan Sultan Kelantan (Hari Kedua),state,no,https://malaysiacalender.com
+2027-10-09,Saturday,Sarawak,MY-13,Governor of Sarawak's Birthday,Hari Jadi Yang di-Pertua Negeri Sarawak,state,no,https://malaysiacalender.com
+2027-10-28,Thursday,Johor,MY-01,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-10-28,Thursday,Kedah,MY-02,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-10-28,Thursday,Kelantan,MY-03,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-10-28,Thursday,Kuala Lumpur,MY-14,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-10-28,Thursday,Labuan,MY-15,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-10-28,Thursday,Melaka,MY-04,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-10-28,Thursday,Negeri Sembilan,MY-05,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-10-28,Thursday,Pahang,MY-06,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-10-28,Thursday,Penang,MY-07,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-10-28,Thursday,Perak,MY-08,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-10-28,Thursday,Perlis,MY-09,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-10-28,Thursday,Putrajaya,MY-16,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-10-28,Thursday,Sabah,MY-12,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-10-28,Thursday,Selangor,MY-10,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-10-28,Thursday,Terengganu,MY-11,Deepavali,Hari Deepavali,federal,yes,https://malaysiacalender.com
+2027-11-05,Friday,Perak,MY-08,Sultan of Perak's Birthday,Hari Keputeraan Sultan Perak,state,no,https://malaysiacalender.com
+2027-12-11,Saturday,Selangor,MY-10,Sultan of Selangor's Birthday,Hari Keputeraan Sultan Selangor,state,no,https://malaysiacalender.com
+2027-12-24,Friday,Sabah,MY-12,Christmas Eve,Christmas Eve,state,no,https://malaysiacalender.com
+2027-12-25,Saturday,Johor,MY-01,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Kedah,MY-02,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Kelantan,MY-03,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Kuala Lumpur,MY-14,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Labuan,MY-15,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Melaka,MY-04,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Negeri Sembilan,MY-05,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Pahang,MY-06,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Penang,MY-07,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Perak,MY-08,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Perlis,MY-09,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Putrajaya,MY-16,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Sabah,MY-12,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Sarawak,MY-13,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Selangor,MY-10,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-25,Saturday,Terengganu,MY-11,Christmas Day,Hari Krismas,federal,no,https://malaysiacalender.com
+2027-12-26,Sunday,Kedah,MY-02,Israk and Mikraj,Israk dan Mikraj,state,no,https://malaysiacalender.com
+2027-12-26,Sunday,Negeri Sembilan,MY-05,Israk and Mikraj,Israk dan Mikraj,state,no,https://malaysiacalender.com
+2027-12-26,Sunday,Perlis,MY-09,Israk and Mikraj,Israk dan Mikraj,state,no,https://malaysiacalender.com
+2027-12-26,Sunday,Terengganu,MY-11,Israk and Mikraj,Israk dan Mikraj,state,no,https://malaysiacalender.com
+2027-12-27,Monday,Negeri Sembilan,MY-05,Replacement holiday (expected): Israk and Mikraj,Cuti ganti (dijangka): Israk dan Mikraj,replacement,yes,https://malaysiacalender.com
+2027-12-27,Monday,Perlis,MY-09,Replacement holiday (expected): Israk and Mikraj,Cuti ganti (dijangka): Israk dan Mikraj,replacement,yes,https://malaysiacalender.com
